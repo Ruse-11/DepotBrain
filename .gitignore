@@ -1,0 +1,20 @@
+# Office lock files
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Editors and OS
+.idea/
+.vscode/
+Thumbs.db
+
+# Footage of people stays out of Git
+videos/

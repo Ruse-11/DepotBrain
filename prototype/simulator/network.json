@@ -1,0 +1,2442 @@
+{
+ "source": "ChennaiGTFS 0.2.0 (UngalSoththu), MTC app data April 2026. Not official.",
+ "depot": "Iyyappanthangal (IY)",
+ "corridors": [
+  {
+   "id": "26R",
+   "name": "Royapuram",
+   "colour": "#e6b800",
+   "max_wait": 15,
+   "out": [
+    {
+     "name": "Iyyappanthangal Bus Depot",
+     "lat": 13.03812,
+     "lon": 80.13487,
+     "minute": 0,
+     "km": 0.0
+    },
+    {
+     "name": "Porur",
+     "lat": 13.03624,
+     "lon": 80.15321,
+     "minute": 5,
+     "km": 2.0
+    },
+    {
+     "name": "Porur Arcot Road",
+     "lat": 13.03551,
+     "lon": 80.15649,
+     "minute": 6,
+     "km": 2.36
+    },
+    {
+     "name": "Karambakkam",
+     "lat": 13.03739,
+     "lon": 80.15893,
+     "minute": 7,
+     "km": 2.7
+    },
+    {
+     "name": "Lakshmi Nagar",
+     "lat": 13.03833,
+     "lon": 80.16502,
+     "minute": 9,
+     "km": 3.37
+    },
+    {
+     "name": "Jai Garden",
+     "lat": 13.03886,
+     "lon": 80.1683,
+     "minute": 10,
+     "km": 3.73
+    },
+    {
+     "name": "Valasaravakkam",
+     "lat": 13.0412,
+     "lon": 80.17357,
+     "minute": 11,
+     "km": 4.35
+    },
+    {
+     "name": "Kesavardhini",
+     "lat": 13.04209,
+     "lon": 80.1781,
+     "minute": 12,
+     "km": 4.86
+    },
+    {
+     "name": "Alwar Thirunagar",
+     "lat": 13.04439,
+     "lon": 80.18475,
+     "minute": 14,
+     "km": 5.62
+    },
+    {
+     "name": "Virugambakkam",
+     "lat": 13.04668,
+     "lon": 80.19157,
+     "minute": 16,
+     "km": 6.4
+    },
+    {
+     "name": "Avichi School",
+     "lat": 13.04752,
+     "lon": 80.19777,
+     "minute": 18,
+     "km": 7.08
+    },
+    {
+     "name": "Vadapalani Bus Stand",
+     "lat": 13.04919,
+     "lon": 80.20705,
+     "minute": 21,
+     "km": 8.1
+    },
+    {
+     "name": "Ram Theatre",
+     "lat": 13.0515,
+     "lon": 80.21709,
+     "minute": 24,
+     "km": 9.22
+    },
+    {
+     "name": "Power House Kodambakkam",
+     "lat": 13.05246,
+     "lon": 80.22025,
+     "minute": 25,
+     "km": 9.58
+    },
+    {
+     "name": "Trustpuram",
+     "lat": 13.05284,
+     "lon": 80.22151,
+     "minute": 26,
+     "km": 9.72
+    },
+    {
+     "name": "Meenakshi College",
+     "lat": 13.0541,
+     "lon": 80.22792,
+     "minute": 28,
+     "km": 10.43
+    },
+    {
+     "name": "Periyar Salai",
+     "lat": 13.0534,
+     "lon": 80.23682,
+     "minute": 30,
+     "km": 11.4
+    },
+    {
+     "name": "Vetnary Hospital",
+     "lat": 13.05279,
+     "lon": 80.23978,
+     "minute": 31,
+     "km": 11.72
+    },
+    {
+     "name": "Valluvar Kottam",
+     "lat": 13.05375,
+     "lon": 80.24207,
+     "minute": 32,
+     "km": 11.99
+    },
+    {
+     "name": "Corporation School Office",
+     "lat": 13.0565,
+     "lon": 80.24249,
+     "minute": 33,
+     "km": 12.3
+    },
+    {
+     "name": "Sterling Road Chetpat",
+     "lat": 13.06204,
+     "lon": 80.24317,
+     "minute": 34,
+     "km": 12.92
+    },
+    {
+     "name": "Taj Hotel Or Uthamar Gandhi Salai",
+     "lat": 13.06069,
+     "lon": 80.24747,
+     "minute": 40,
+     "km": 13.41
+    },
+    {
+     "name": "Income Tax Office",
+     "lat": 13.05737,
+     "lon": 80.24865,
+     "minute": 43,
+     "km": 13.8
+    },
+    {
+     "name": "M.O.P Vaishnava College",
+     "lat": 13.05499,
+     "lon": 80.24956,
+     "minute": 44,
+     "km": 14.09
+    },
+    {
+     "name": "Gemini P H Or U S I S",
+     "lat": 13.05268,
+     "lon": 80.25099,
+     "minute": 45,
+     "km": 14.39
+    },
+    {
+     "name": "Thousand Light Or U S Embassy",
+     "lat": 13.05366,
+     "lon": 80.25268,
+     "minute": 46,
+     "km": 14.6
+    },
+    {
+     "name": "Spencer Plaza",
+     "lat": 13.06091,
+     "lon": 80.26127,
+     "minute": 50,
+     "km": 15.83
+    },
+    {
+     "name": "Lic",
+     "lat": 13.06298,
+     "lon": 80.26387,
+     "minute": 51,
+     "km": 16.19
+    },
+    {
+     "name": "Shanthi Theatre",
+     "lat": 13.06775,
+     "lon": 80.26893,
+     "minute": 53,
+     "km": 16.96
+    },
+    {
+     "name": "Simpson",
+     "lat": 13.07111,
+     "lon": 80.27401,
+     "minute": 55,
+     "km": 17.62
+    },
+    {
+     "name": "Pallavan Salai",
+     "lat": 13.07561,
+     "lon": 80.27621,
+     "minute": 56,
+     "km": 18.18
+    },
+    {
+     "name": "Mgr Central Railway Station",
+     "lat": 13.08173,
+     "lon": 80.27532,
+     "minute": 58,
+     "km": 18.86
+    },
+    {
+     "name": "Central Dental College",
+     "lat": 13.08299,
+     "lon": 80.28199,
+     "minute": 60,
+     "km": 19.6
+    },
+    {
+     "name": "High Court",
+     "lat": 13.08502,
+     "lon": 80.28344,
+     "minute": 61,
+     "km": 19.87
+    },
+    {
+     "name": "Parrys Corner",
+     "lat": 13.09077,
+     "lon": 80.29099,
+     "minute": 64,
+     "km": 20.91
+    },
+    {
+     "name": "Beach Station",
+     "lat": 13.09453,
+     "lon": 80.29224,
+     "minute": 65,
+     "km": 21.35
+    },
+    {
+     "name": "Collector Office",
+     "lat": 13.09629,
+     "lon": 80.2928,
+     "minute": 66,
+     "km": 21.56
+    },
+    {
+     "name": "Clive Battery",
+     "lat": 13.099,
+     "lon": 80.29374,
+     "minute": 67,
+     "km": 21.88
+    },
+    {
+     "name": "Royapuram terminus",
+     "lat": 13.10212,
+     "lon": 80.29424,
+     "minute": 71,
+     "km": 22.23
+    }
+   ],
+   "back": [
+    {
+     "name": "Royapuram terminus",
+     "lat": 13.10212,
+     "lon": 80.29424,
+     "minute": 0.0,
+     "km": 0.0
+    },
+    {
+     "name": "Clive Battery",
+     "lat": 13.09931,
+     "lon": 80.29398,
+     "minute": 4.0,
+     "km": 0.31
+    },
+    {
+     "name": "Collector Office",
+     "lat": 13.09621,
+     "lon": 80.29299,
+     "minute": 5.0,
+     "km": 0.67
+    },
+    {
+     "name": "Beach Station",
+     "lat": 13.09407,
+     "lon": 80.29228,
+     "minute": 6.0,
+     "km": 0.92
+    },
+    {
+     "name": "Parrys Corner",
+     "lat": 13.0896,
+     "lon": 80.29078,
+     "minute": 7.0,
+     "km": 1.45
+    },
+    {
+     "name": "High Court",
+     "lat": 13.08528,
+     "lon": 80.28445,
+     "minute": 9.0,
+     "km": 2.28
+    },
+    {
+     "name": "Mgr Central Or Rajiv Gandhi Government General Hospital",
+     "lat": 13.0818,
+     "lon": 80.2768,
+     "minute": 12.0,
+     "km": 3.2
+    },
+    {
+     "name": "Pallavan Salai",
+     "lat": 13.07483,
+     "lon": 80.27642,
+     "minute": 15.0,
+     "km": 3.98
+    },
+    {
+     "name": "Simpson",
+     "lat": 13.07054,
+     "lon": 80.27388,
+     "minute": 16.0,
+     "km": 4.53
+    },
+    {
+     "name": "Shanthi Theatre",
+     "lat": 13.06723,
+     "lon": 80.27048,
+     "minute": 17.0,
+     "km": 5.05
+    },
+    {
+     "name": "Lic",
+     "lat": 13.06468,
+     "lon": 80.26634,
+     "minute": 18.0,
+     "km": 5.58
+    },
+    {
+     "name": "Spencer Plaza TVS",
+     "lat": 13.05949,
+     "lon": 80.25992,
+     "minute": 20.0,
+     "km": 6.48
+    },
+    {
+     "name": "Anand Theatre Or Thousand Light",
+     "lat": 13.05733,
+     "lon": 80.2575,
+     "minute": 21.0,
+     "km": 6.84
+    },
+    {
+     "name": "Church Park School",
+     "lat": 13.05433,
+     "lon": 80.25382,
+     "minute": 22.0,
+     "km": 7.36
+    },
+    {
+     "name": "Bharathirajaa Hospital",
+     "lat": 13.0477,
+     "lon": 80.2451,
+     "minute": 26.0,
+     "km": 8.55
+    },
+    {
+     "name": "Duraiswamy Subway Or Pothys",
+     "lat": 13.04071,
+     "lon": 80.23098,
+     "minute": 31.0,
+     "km": 10.27
+    },
+    {
+     "name": "Brindavan Street",
+     "lat": 13.04209,
+     "lon": 80.22506,
+     "minute": 32.0,
+     "km": 10.93
+    },
+    {
+     "name": "Anjugam School",
+     "lat": 13.0413,
+     "lon": 80.22169,
+     "minute": 33.0,
+     "km": 11.31
+    },
+    {
+     "name": "Postal Colony",
+     "lat": 13.03661,
+     "lon": 80.22075,
+     "minute": 34.0,
+     "km": 11.84
+    },
+    {
+     "name": "Mettupalayam",
+     "lat": 13.03225,
+     "lon": 80.22005,
+     "minute": 36.0,
+     "km": 12.33
+    },
+    {
+     "name": "Intercity Bus Stop",
+     "lat": 13.03133,
+     "lon": 80.21571,
+     "minute": 37.0,
+     "km": 12.81
+    },
+    {
+     "name": "Ashok Nagar 11th Avenue",
+     "lat": 13.0317,
+     "lon": 80.21259,
+     "minute": 38.0,
+     "km": 13.15
+    },
+    {
+     "name": "K.K.Nagar E.S.I Hospital",
+     "lat": 13.03522,
+     "lon": 80.20863,
+     "minute": 40.0,
+     "km": 13.73
+    },
+    {
+     "name": "Double Tank",
+     "lat": 13.03857,
+     "lon": 80.2015,
+     "minute": 43.0,
+     "km": 14.59
+    },
+    {
+     "name": "Ayappan Kovil",
+     "lat": 13.03924,
+     "lon": 80.19715,
+     "minute": 44.0,
+     "km": 15.06
+    },
+    {
+     "name": "Amudam",
+     "lat": 13.03979,
+     "lon": 80.1933,
+     "minute": 45.0,
+     "km": 15.49
+    },
+    {
+     "name": "West Kk Nagar Depot",
+     "lat": 13.0442,
+     "lon": 80.19361,
+     "minute": 46.0,
+     "km": 15.98
+    },
+    {
+     "name": "Alwar Thirunagar",
+     "lat": 13.04428,
+     "lon": 80.18492,
+     "minute": 49.0,
+     "km": 16.92
+    },
+    {
+     "name": "Kesavardhini",
+     "lat": 13.04189,
+     "lon": 80.17795,
+     "minute": 51.0,
+     "km": 17.72
+    },
+    {
+     "name": "Valasaravakkam",
+     "lat": 13.04104,
+     "lon": 80.1737,
+     "minute": 52.0,
+     "km": 18.19
+    },
+    {
+     "name": "Jai Garden",
+     "lat": 13.03879,
+     "lon": 80.16873,
+     "minute": 53.0,
+     "km": 18.78
+    },
+    {
+     "name": "Porur",
+     "lat": 13.03525,
+     "lon": 80.1547,
+     "minute": 58.0,
+     "km": 20.35
+    },
+    {
+     "name": "Ramachandra Hospital",
+     "lat": 13.03659,
+     "lon": 80.14306,
+     "minute": 61.0,
+     "km": 21.62
+    },
+    {
+     "name": "Iyyappanthangal Bus Depot",
+     "lat": 13.03812,
+     "lon": 80.13487,
+     "minute": 63.0,
+     "km": 22.53
+    }
+   ],
+   "departures": [
+    255,
+    258,
+    260,
+    265,
+    298,
+    305,
+    314,
+    325,
+    335,
+    345,
+    346,
+    355,
+    375,
+    378,
+    380,
+    385,
+    394,
+    402,
+    410,
+    415,
+    415,
+    430,
+    430,
+    435,
+    440,
+    445,
+    470,
+    480,
+    485,
+    485,
+    492,
+    495,
+    502,
+    505,
+    510,
+    517,
+    520,
+    525,
+    530,
+    535,
+    555,
+    560,
+    565,
+    565,
+    575,
+    580,
+    585,
+    598,
+    605,
+    605,
+    620,
+    625,
+    635,
+    647,
+    654,
+    655,
+    670,
+    685,
+    690,
+    700,
+    707,
+    719,
+    725,
+    730,
+    750,
+    755,
+    755,
+    765,
+    765,
+    775,
+    790,
+    795,
+    795,
+    810,
+    820,
+    825,
+    840,
+    850,
+    855,
+    870,
+    875,
+    875,
+    880,
+    890,
+    895,
+    897,
+    905,
+    905,
+    910,
+    910,
+    915,
+    930,
+    935,
+    950,
+    960,
+    975,
+    985,
+    990,
+    990,
+    995,
+    1000,
+    1005,
+    1015,
+    1015,
+    1020,
+    1025,
+    1035,
+    1040,
+    1040,
+    1045,
+    1050,
+    1060,
+    1075,
+    1080,
+    1085,
+    1090,
+    1095,
+    1095,
+    1100,
+    1105,
+    1115,
+    1115,
+    1125,
+    1127,
+    1130,
+    1135,
+    1150,
+    1155,
+    1165,
+    1190,
+    1194,
+    1200,
+    1200,
+    1210,
+    1230,
+    1240,
+    1270
+   ]
+  },
+  {
+   "id": "49",
+   "name": "Thiruvanmiyur",
+   "colour": "#00a896",
+   "max_wait": 20,
+   "out": [
+    {
+     "name": "Iyyappanthangal Bus Terminus",
+     "lat": 13.03753,
+     "lon": 80.13477,
+     "minute": 0,
+     "km": 0.0
+    },
+    {
+     "name": "Iyappanthangal",
+     "lat": 13.03736,
+     "lon": 80.13892,
+     "minute": 1,
+     "km": 0.45
+    },
+    {
+     "name": "Ramachandra Hospital",
+     "lat": 13.03694,
+     "lon": 80.14203,
+     "minute": 2,
+     "km": 0.79
+    },
+    {
+     "name": "Retteri Gandhi Nagar",
+     "lat": 13.0363,
+     "lon": 80.14811,
+     "minute": 4,
+     "km": 1.45
+    },
+    {
+     "name": "Porur",
+     "lat": 13.03624,
+     "lon": 80.15321,
+     "minute": 5,
+     "km": 2.01
+    },
+    {
+     "name": "Porur Junction",
+     "lat": 13.03465,
+     "lon": 80.15653,
+     "minute": 6,
+     "km": 2.41
+    },
+    {
+     "name": "Gopala Krishna Theatre",
+     "lat": 13.03349,
+     "lon": 80.16162,
+     "minute": 7,
+     "km": 2.97
+    },
+    {
+     "name": "Porur Shakthi Nagar",
+     "lat": 13.03158,
+     "lon": 80.16507,
+     "minute": 8,
+     "km": 3.4
+    },
+    {
+     "name": "Mugalivakkam",
+     "lat": 13.0292,
+     "lon": 80.16926,
+     "minute": 10,
+     "km": 3.93
+    },
+    {
+     "name": "Dlf",
+     "lat": 13.02498,
+     "lon": 80.17676,
+     "minute": 12,
+     "km": 4.87
+    },
+    {
+     "name": "D.L.F.",
+     "lat": 13.02382,
+     "lon": 80.17891,
+     "minute": 13,
+     "km": 5.13
+    },
+    {
+     "name": "Miot Hospital",
+     "lat": 13.02083,
+     "lon": 80.18448,
+     "minute": 15,
+     "km": 5.82
+    },
+    {
+     "name": "Nandambakkam",
+     "lat": 13.01659,
+     "lon": 80.18995,
+     "minute": 17,
+     "km": 6.58
+    },
+    {
+     "name": "Contonment Cemetery",
+     "lat": 13.01436,
+     "lon": 80.19361,
+     "minute": 18,
+     "km": 7.05
+    },
+    {
+     "name": "Military Quarters",
+     "lat": 13.01097,
+     "lon": 80.19583,
+     "minute": 19,
+     "km": 7.49
+    },
+    {
+     "name": "Butt Road",
+     "lat": 13.00866,
+     "lon": 80.19799,
+     "minute": 20,
+     "km": 7.84
+    },
+    {
+     "name": "Kathipara",
+     "lat": 13.00861,
+     "lon": 80.20232,
+     "minute": 21,
+     "km": 8.31
+    },
+    {
+     "name": "Guindy Bus Terminus",
+     "lat": 13.00928,
+     "lon": 80.21128,
+     "minute": 39,
+     "km": 9.28
+    },
+    {
+     "name": "Chellammal College",
+     "lat": 13.01215,
+     "lon": 80.22034,
+     "minute": 56,
+     "km": 10.32
+    },
+    {
+     "name": "Chinnamalai Or Saidapet Court",
+     "lat": 13.01364,
+     "lon": 80.22658,
+     "minute": 57,
+     "km": 11.01
+    },
+    {
+     "name": "Anna University",
+     "lat": 13.00829,
+     "lon": 80.23346,
+     "minute": 58,
+     "km": 11.97
+    },
+    {
+     "name": "Iit Madras Or Guindy National Park",
+     "lat": 13.0068,
+     "lon": 80.24097,
+     "minute": 60,
+     "km": 12.8
+    },
+    {
+     "name": "Adyar Gandhi Nagar",
+     "lat": 13.00682,
+     "lon": 80.24946,
+     "minute": 61,
+     "km": 13.72
+    },
+    {
+     "name": "Adyar Signal",
+     "lat": 13.00639,
+     "lon": 80.25756,
+     "minute": 64,
+     "km": 14.59
+    },
+    {
+     "name": "Adyar Depot",
+     "lat": 12.9991,
+     "lon": 80.25638,
+     "minute": 68,
+     "km": 15.42
+    },
+    {
+     "name": "Jayanthi Theatre",
+     "lat": 12.98892,
+     "lon": 80.25602,
+     "minute": 70,
+     "km": 16.55
+    },
+    {
+     "name": "Thiruvanmiyur Bus Stand",
+     "lat": 12.98695,
+     "lon": 80.25929,
+     "minute": 71,
+     "km": 16.96
+    }
+   ],
+   "back": [
+    {
+     "name": "Thiruvanmiyur Bus Stand",
+     "lat": 12.98695,
+     "lon": 80.25929,
+     "minute": 0.0,
+     "km": 0.0
+    },
+    {
+     "name": "Jayanthi Theatre",
+     "lat": 12.98872,
+     "lon": 80.25585,
+     "minute": 3.0,
+     "km": 0.42
+    },
+    {
+     "name": "Adyar Depot",
+     "lat": 12.9988,
+     "lon": 80.25588,
+     "minute": 6.0,
+     "km": 1.54
+    },
+    {
+     "name": "Adyar Signal",
+     "lat": 13.00649,
+     "lon": 80.25737,
+     "minute": 9.0,
+     "km": 2.41
+    },
+    {
+     "name": "Adyar Gandhi Nagar",
+     "lat": 13.00668,
+     "lon": 80.24984,
+     "minute": 12.0,
+     "km": 3.23
+    },
+    {
+     "name": "Madhya Kailash",
+     "lat": 13.00658,
+     "lon": 80.24593,
+     "minute": 21.0,
+     "km": 3.65
+    },
+    {
+     "name": "Iit Madras Or Guindy National Park",
+     "lat": 13.00682,
+     "lon": 80.24,
+     "minute": 23.0,
+     "km": 4.3
+    },
+    {
+     "name": "Anna University",
+     "lat": 13.00742,
+     "lon": 80.23668,
+     "minute": 24.0,
+     "km": 4.66
+    },
+    {
+     "name": "Raj Bhavan Quarters",
+     "lat": 13.01056,
+     "lon": 80.22519,
+     "minute": 27.0,
+     "km": 5.95
+    },
+    {
+     "name": "Concorde Or Chellammal College",
+     "lat": 13.01186,
+     "lon": 80.22195,
+     "minute": 29.0,
+     "km": 6.33
+    },
+    {
+     "name": "Chellammal College",
+     "lat": 13.01169,
+     "lon": 80.21968,
+     "minute": 30.0,
+     "km": 6.58
+    },
+    {
+     "name": "Guindy Railway Station",
+     "lat": 13.00824,
+     "lon": 80.21334,
+     "minute": 31.0,
+     "km": 7.37
+    },
+    {
+     "name": "Guindy M K N Salai",
+     "lat": 13.00726,
+     "lon": 80.20972,
+     "minute": 34.0,
+     "km": 7.77
+    },
+    {
+     "name": "Kathipara",
+     "lat": 13.00738,
+     "lon": 80.20165,
+     "minute": 36.0,
+     "km": 8.65
+    },
+    {
+     "name": "Butt Road",
+     "lat": 13.00729,
+     "lon": 80.1971,
+     "minute": 37.0,
+     "km": 9.14
+    },
+    {
+     "name": "Military Quarters",
+     "lat": 13.01086,
+     "lon": 80.19562,
+     "minute": 38.0,
+     "km": 9.57
+    },
+    {
+     "name": "Contonment Cemetery",
+     "lat": 13.01457,
+     "lon": 80.19306,
+     "minute": 40.0,
+     "km": 10.07
+    },
+    {
+     "name": "Nandambakkam",
+     "lat": 13.01671,
+     "lon": 80.1892,
+     "minute": 41.0,
+     "km": 10.55
+    },
+    {
+     "name": "Miot Hospital",
+     "lat": 13.02061,
+     "lon": 80.18442,
+     "minute": 42.0,
+     "km": 11.22
+    },
+    {
+     "name": "D.L.F.",
+     "lat": 13.02365,
+     "lon": 80.17875,
+     "minute": 43.0,
+     "km": 11.93
+    },
+    {
+     "name": "Mugalivakkam",
+     "lat": 13.02944,
+     "lon": 80.16838,
+     "minute": 46.0,
+     "km": 13.22
+    },
+    {
+     "name": "Porur Shakthi Nagar",
+     "lat": 13.03144,
+     "lon": 80.16484,
+     "minute": 47.0,
+     "km": 13.66
+    },
+    {
+     "name": "Gopala Krishna Theatre",
+     "lat": 13.03392,
+     "lon": 80.16039,
+     "minute": 48.0,
+     "km": 14.22
+    },
+    {
+     "name": "Porur",
+     "lat": 13.03525,
+     "lon": 80.1547,
+     "minute": 50.0,
+     "km": 14.85
+    },
+    {
+     "name": "Retteri Gandhi Nagar",
+     "lat": 13.03614,
+     "lon": 80.14833,
+     "minute": 52.0,
+     "km": 15.55
+    },
+    {
+     "name": "Ramachandra Hospital",
+     "lat": 13.03659,
+     "lon": 80.14306,
+     "minute": 53.0,
+     "km": 16.12
+    },
+    {
+     "name": "Iyappanthangal",
+     "lat": 13.03716,
+     "lon": 80.1387,
+     "minute": 54.0,
+     "km": 16.6
+    },
+    {
+     "name": "Iyyappanthangal Bus Terminus",
+     "lat": 13.03753,
+     "lon": 80.13477,
+     "minute": 55.0,
+     "km": 17.03
+    }
+   ],
+   "departures": [
+    280,
+    300,
+    340,
+    360,
+    370,
+    380,
+    390,
+    400,
+    410,
+    415,
+    420,
+    430,
+    440,
+    460,
+    470,
+    480,
+    500,
+    520,
+    535,
+    550,
+    560,
+    570,
+    580,
+    585,
+    590,
+    600,
+    620,
+    640,
+    645,
+    660,
+    680,
+    690,
+    700,
+    710,
+    720,
+    730,
+    740,
+    750,
+    755,
+    770,
+    790,
+    805,
+    810,
+    830,
+    845,
+    860,
+    870,
+    880,
+    890,
+    900,
+    910,
+    920,
+    925,
+    935,
+    950,
+    965,
+    975,
+    985,
+    1000,
+    1015,
+    1025,
+    1035,
+    1050,
+    1060,
+    1070,
+    1080,
+    1090,
+    1095,
+    1105,
+    1120,
+    1135,
+    1140,
+    1150,
+    1165,
+    1180,
+    1200,
+    1210,
+    1220,
+    1230,
+    1245,
+    1265,
+    1290,
+    1310
+   ]
+  },
+  {
+   "id": "37G",
+   "name": "Vallalar Nagar",
+   "colour": "#d1495b",
+   "max_wait": 60,
+   "out": [
+    {
+     "name": "Iyyappanthangal Bus Depot",
+     "lat": 13.03812,
+     "lon": 80.13487,
+     "minute": 0.0,
+     "km": 0.0
+    },
+    {
+     "name": "Ramachandra Hospital",
+     "lat": 13.03694,
+     "lon": 80.14203,
+     "minute": 2.0,
+     "km": 0.79
+    },
+    {
+     "name": "Retteri Gandhi Nagar",
+     "lat": 13.0363,
+     "lon": 80.14811,
+     "minute": 4.0,
+     "km": 1.45
+    },
+    {
+     "name": "Porur",
+     "lat": 13.03624,
+     "lon": 80.15321,
+     "minute": 6.0,
+     "km": 2.0
+    },
+    {
+     "name": "Porur Arcot Road",
+     "lat": 13.03551,
+     "lon": 80.15649,
+     "minute": 7.0,
+     "km": 2.37
+    },
+    {
+     "name": "Karambakkam",
+     "lat": 13.03739,
+     "lon": 80.15893,
+     "minute": 8.0,
+     "km": 2.7
+    },
+    {
+     "name": "Lakshmi Nagar",
+     "lat": 13.03833,
+     "lon": 80.16502,
+     "minute": 9.0,
+     "km": 3.37
+    },
+    {
+     "name": "Jai Garden",
+     "lat": 13.03886,
+     "lon": 80.1683,
+     "minute": 10.0,
+     "km": 3.73
+    },
+    {
+     "name": "Valasaravakkam",
+     "lat": 13.0412,
+     "lon": 80.17357,
+     "minute": 11.0,
+     "km": 4.36
+    },
+    {
+     "name": "Kesavardhini",
+     "lat": 13.04209,
+     "lon": 80.1781,
+     "minute": 12.0,
+     "km": 4.86
+    },
+    {
+     "name": "Alwar Thirunagar",
+     "lat": 13.04439,
+     "lon": 80.18475,
+     "minute": 14.0,
+     "km": 5.62
+    },
+    {
+     "name": "Virugambakkam",
+     "lat": 13.04668,
+     "lon": 80.19157,
+     "minute": 16.0,
+     "km": 6.41
+    },
+    {
+     "name": "Avichi School",
+     "lat": 13.04752,
+     "lon": 80.19777,
+     "minute": 18.0,
+     "km": 7.08
+    },
+    {
+     "name": "Vadapalani Bus Stand",
+     "lat": 13.04919,
+     "lon": 80.20705,
+     "minute": 20.0,
+     "km": 8.11
+    },
+    {
+     "name": "Vadapalani Kovil",
+     "lat": 13.0502,
+     "lon": 80.21352,
+     "minute": 23.0,
+     "km": 8.82
+    },
+    {
+     "name": "Power House Kodambakkam",
+     "lat": 13.05246,
+     "lon": 80.22025,
+     "minute": 25.0,
+     "km": 9.59
+    },
+    {
+     "name": "Trustpuram",
+     "lat": 13.05284,
+     "lon": 80.22151,
+     "minute": 26.0,
+     "km": 9.73
+    },
+    {
+     "name": "Liberty",
+     "lat": 13.05398,
+     "lon": 80.2273,
+     "minute": 27.0,
+     "km": 10.37
+    },
+    {
+     "name": "Meenakshi College",
+     "lat": 13.0541,
+     "lon": 80.22792,
+     "minute": 28.0,
+     "km": 10.44
+    },
+    {
+     "name": "Kamdar Nagar",
+     "lat": 13.05374,
+     "lon": 80.23499,
+     "minute": 29.0,
+     "km": 11.2
+    },
+    {
+     "name": "Periyar Salai",
+     "lat": 13.0534,
+     "lon": 80.23682,
+     "minute": 30.0,
+     "km": 11.41
+    },
+    {
+     "name": "Vetnary Hospital",
+     "lat": 13.05279,
+     "lon": 80.23978,
+     "minute": 31.0,
+     "km": 11.73
+    },
+    {
+     "name": "Valluvar Kottam",
+     "lat": 13.05375,
+     "lon": 80.24207,
+     "minute": 32.0,
+     "km": 12.0
+    },
+    {
+     "name": "Sterling Road Chetpat",
+     "lat": 13.06204,
+     "lon": 80.24317,
+     "minute": 34.0,
+     "km": 12.93
+    },
+    {
+     "name": "Chetpet",
+     "lat": 13.06985,
+     "lon": 80.24209,
+     "minute": 36.0,
+     "km": 13.81
+    },
+    {
+     "name": "Kmc Hospital",
+     "lat": 13.07797,
+     "lon": 80.24412,
+     "minute": 38.0,
+     "km": 14.74
+    },
+    {
+     "name": "Motcham Aysha Hospital Or Motcham Theatre",
+     "lat": 13.08488,
+     "lon": 80.25017,
+     "minute": 40.0,
+     "km": 15.75
+    },
+    {
+     "name": "Madharsha",
+     "lat": 13.08578,
+     "lon": 80.25181,
+     "minute": 41.0,
+     "km": 15.95
+    },
+    {
+     "name": "Purasaivakkam Tank",
+     "lat": 13.08561,
+     "lon": 80.25375,
+     "minute": 42.0,
+     "km": 16.16
+    },
+    {
+     "name": "Doveton",
+     "lat": 13.087,
+     "lon": 80.25784,
+     "minute": 43.0,
+     "km": 16.63
+    },
+    {
+     "name": "Choolai Post Office",
+     "lat": 13.09025,
+     "lon": 80.26533,
+     "minute": 45.0,
+     "km": 17.52
+    },
+    {
+     "name": "Choolai Rountana",
+     "lat": 13.09129,
+     "lon": 80.26931,
+     "minute": 46.0,
+     "km": 17.97
+    },
+    {
+     "name": "Natraj Theatre",
+     "lat": 13.09329,
+     "lon": 80.26871,
+     "minute": 47.0,
+     "km": 18.2
+    },
+    {
+     "name": "Power House Basin Bridge",
+     "lat": 13.09826,
+     "lon": 80.26841,
+     "minute": 48.0,
+     "km": 18.75
+    },
+    {
+     "name": "Basin Bridge Railway Station",
+     "lat": 13.10179,
+     "lon": 80.27047,
+     "minute": 49.0,
+     "km": 19.2
+    },
+    {
+     "name": "Ramalingapuram Toll",
+     "lat": 13.10914,
+     "lon": 80.26726,
+     "minute": 51.0,
+     "km": 20.09
+    },
+    {
+     "name": "Vallalar Nagar",
+     "lat": 13.10596,
+     "lon": 80.28037,
+     "minute": 54.0,
+     "km": 21.56
+    }
+   ],
+   "back": [
+    {
+     "name": "Vallalar Nagar",
+     "lat": 13.10596,
+     "lon": 80.28037,
+     "minute": 0.0,
+     "km": 0.0
+    },
+    {
+     "name": "Vallalar Nagar BT",
+     "lat": 13.10574,
+     "lon": 80.28038,
+     "minute": 6.0,
+     "km": 0.02
+    },
+    {
+     "name": "Padmanaba Theatre",
+     "lat": 13.10222,
+     "lon": 80.2742,
+     "minute": 8.0,
+     "km": 0.8
+    },
+    {
+     "name": "Basin Bridge Railway Station",
+     "lat": 13.10143,
+     "lon": 80.27056,
+     "minute": 10.0,
+     "km": 1.2
+    },
+    {
+     "name": "Power House Basin Bridge",
+     "lat": 13.09808,
+     "lon": 80.26845,
+     "minute": 11.0,
+     "km": 1.64
+    },
+    {
+     "name": "Natraj Theatre",
+     "lat": 13.09275,
+     "lon": 80.26917,
+     "minute": 13.0,
+     "km": 2.24
+    },
+    {
+     "name": "Choolai Rountana",
+     "lat": 13.09126,
+     "lon": 80.26947,
+     "minute": 14.0,
+     "km": 2.41
+    },
+    {
+     "name": "Choolai Post Office",
+     "lat": 13.09005,
+     "lon": 80.26523,
+     "minute": 16.0,
+     "km": 2.89
+    },
+    {
+     "name": "Doveton",
+     "lat": 13.08644,
+     "lon": 80.25687,
+     "minute": 21.0,
+     "km": 3.88
+    },
+    {
+     "name": "Purasaivakkam Tank",
+     "lat": 13.08365,
+     "lon": 80.2546,
+     "minute": 22.0,
+     "km": 4.27
+    },
+    {
+     "name": "Dasaprakash",
+     "lat": 13.07873,
+     "lon": 80.25356,
+     "minute": 24.0,
+     "km": 4.83
+    },
+    {
+     "name": "Neyveli House",
+     "lat": 13.07807,
+     "lon": 80.24692,
+     "minute": 25.0,
+     "km": 5.55
+    },
+    {
+     "name": "Chetpet",
+     "lat": 13.07034,
+     "lon": 80.24207,
+     "minute": 28.0,
+     "km": 6.56
+    },
+    {
+     "name": "Metrological Department Sterling Road",
+     "lat": 13.06767,
+     "lon": 80.2464,
+     "minute": 30.0,
+     "km": 7.12
+    },
+    {
+     "name": "Sterling Road Chetpat",
+     "lat": 13.06204,
+     "lon": 80.24329,
+     "minute": 34.0,
+     "km": 7.83
+    },
+    {
+     "name": "Valluvar Kottam",
+     "lat": 13.05381,
+     "lon": 80.24227,
+     "minute": 41.0,
+     "km": 8.75
+    },
+    {
+     "name": "Vetnary Hospital",
+     "lat": 13.05255,
+     "lon": 80.24016,
+     "minute": 44.0,
+     "km": 9.02
+    },
+    {
+     "name": "Periyar Salai",
+     "lat": 13.05321,
+     "lon": 80.23732,
+     "minute": 45.0,
+     "km": 9.33
+    },
+    {
+     "name": "Liberty",
+     "lat": 13.05382,
+     "lon": 80.22725,
+     "minute": 47.0,
+     "km": 10.43
+    },
+    {
+     "name": "Trustpuram",
+     "lat": 13.05265,
+     "lon": 80.22157,
+     "minute": 48.0,
+     "km": 11.06
+    },
+    {
+     "name": "Power House Kodambakkam",
+     "lat": 13.05186,
+     "lon": 80.22025,
+     "minute": 49.0,
+     "km": 11.22
+    },
+    {
+     "name": "Saamiyar Madam",
+     "lat": 13.04685,
+     "lon": 80.21888,
+     "minute": 50.0,
+     "km": 11.8
+    },
+    {
+     "name": "Nagathamman Koil",
+     "lat": 13.0441,
+     "lon": 80.20896,
+     "minute": 54.0,
+     "km": 12.92
+    },
+    {
+     "name": "Virugambakkam",
+     "lat": 13.04645,
+     "lon": 80.19011,
+     "minute": 59.0,
+     "km": 14.98
+    },
+    {
+     "name": "Alwar Thirunagar",
+     "lat": 13.04428,
+     "lon": 80.18492,
+     "minute": 62.0,
+     "km": 15.59
+    },
+    {
+     "name": "Kesavardhini",
+     "lat": 13.04189,
+     "lon": 80.17795,
+     "minute": 64.0,
+     "km": 16.39
+    },
+    {
+     "name": "Valasaravakkam",
+     "lat": 13.04104,
+     "lon": 80.1737,
+     "minute": 65.0,
+     "km": 16.86
+    },
+    {
+     "name": "Jai Garden",
+     "lat": 13.03879,
+     "lon": 80.16873,
+     "minute": 66.0,
+     "km": 17.45
+    },
+    {
+     "name": "Gopala Krishna Theatre",
+     "lat": 13.03392,
+     "lon": 80.16039,
+     "minute": 70.0,
+     "km": 18.51
+    },
+    {
+     "name": "Porur",
+     "lat": 13.03525,
+     "lon": 80.1547,
+     "minute": 71.0,
+     "km": 19.14
+    },
+    {
+     "name": "Retteri Gandhi Nagar",
+     "lat": 13.03614,
+     "lon": 80.14833,
+     "minute": 72.0,
+     "km": 19.84
+    },
+    {
+     "name": "Ramachandra Hospital",
+     "lat": 13.03659,
+     "lon": 80.14306,
+     "minute": 73.0,
+     "km": 20.41
+    },
+    {
+     "name": "Iyyappanthangal Bus Depot",
+     "lat": 13.03812,
+     "lon": 80.13487,
+     "minute": 75.0,
+     "km": 21.31
+    }
+   ],
+   "departures": [
+    285,
+    325,
+    375,
+    425,
+    460,
+    495,
+    545,
+    615,
+    665,
+    712,
+    770,
+    810,
+    855,
+    905,
+    945,
+    985,
+    1045,
+    1100,
+    1160,
+    1200
+   ]
+  },
+  {
+   "id": "12M",
+   "name": "Mandaveli",
+   "colour": "#3d7bd9",
+   "max_wait": 75,
+   "out": [
+    {
+     "name": "Iyyappanthangal Bus Terminus",
+     "lat": 13.03753,
+     "lon": 80.13477,
+     "minute": 0,
+     "km": 0.0
+    },
+    {
+     "name": "Ramachandra Hospital",
+     "lat": 13.03694,
+     "lon": 80.14203,
+     "minute": 6,
+     "km": 0.79
+    },
+    {
+     "name": "Porur",
+     "lat": 13.03624,
+     "lon": 80.15321,
+     "minute": 9,
+     "km": 2.0
+    },
+    {
+     "name": "Karambakkam",
+     "lat": 13.03739,
+     "lon": 80.15893,
+     "minute": 11,
+     "km": 2.64
+    },
+    {
+     "name": "Lakshmi Nagar",
+     "lat": 13.03833,
+     "lon": 80.16502,
+     "minute": 12,
+     "km": 3.3
+    },
+    {
+     "name": "Jai Garden",
+     "lat": 13.03886,
+     "lon": 80.1683,
+     "minute": 13,
+     "km": 3.66
+    },
+    {
+     "name": "Valasaravakkam",
+     "lat": 13.0412,
+     "lon": 80.17357,
+     "minute": 14,
+     "km": 4.29
+    },
+    {
+     "name": "Kesavardhini",
+     "lat": 13.04209,
+     "lon": 80.1781,
+     "minute": 15,
+     "km": 4.79
+    },
+    {
+     "name": "Alwar Thirunagar",
+     "lat": 13.04439,
+     "lon": 80.18475,
+     "minute": 17,
+     "km": 5.56
+    },
+    {
+     "name": "Virugambakkam",
+     "lat": 13.04668,
+     "lon": 80.19157,
+     "minute": 19,
+     "km": 6.34
+    },
+    {
+     "name": "Avichi School",
+     "lat": 13.04752,
+     "lon": 80.19777,
+     "minute": 20,
+     "km": 7.02
+    },
+    {
+     "name": "K.K.Nagar",
+     "lat": 13.04418,
+     "lon": 80.19378,
+     "minute": 24,
+     "km": 7.59
+    },
+    {
+     "name": "Pondicherry Guest House",
+     "lat": 13.0419,
+     "lon": 80.1934,
+     "minute": 25,
+     "km": 7.84
+    },
+    {
+     "name": "Nesapakkam",
+     "lat": 13.03811,
+     "lon": 80.19284,
+     "minute": 26,
+     "km": 8.27
+    },
+    {
+     "name": "M G R Nagar",
+     "lat": 13.03728,
+     "lon": 80.19597,
+     "minute": 27,
+     "km": 8.62
+    },
+    {
+     "name": "Data Udupi Hotel",
+     "lat": 13.03685,
+     "lon": 80.19854,
+     "minute": 28,
+     "km": 8.9
+    },
+    {
+     "name": "M G R Nagar Market",
+     "lat": 13.03632,
+     "lon": 80.20159,
+     "minute": 29,
+     "km": 9.24
+    },
+    {
+     "name": "K.K.Nagar",
+     "lat": 13.03586,
+     "lon": 80.20545,
+     "minute": 30,
+     "km": 9.66
+    },
+    {
+     "name": "K.K.Nagar E.S.I Hospital",
+     "lat": 13.0355,
+     "lon": 80.20838,
+     "minute": 31,
+     "km": 9.98
+    },
+    {
+     "name": "Ashok Pillar",
+     "lat": 13.03513,
+     "lon": 80.21088,
+     "minute": 32,
+     "km": 10.25
+    },
+    {
+     "name": "Ashok Pillar",
+     "lat": 13.03354,
+     "lon": 80.21209,
+     "minute": 33,
+     "km": 10.47
+    },
+    {
+     "name": "Ram Colony",
+     "lat": 13.03187,
+     "lon": 80.21261,
+     "minute": 34,
+     "km": 10.67
+    },
+    {
+     "name": "Ram Colony",
+     "lat": 13.03423,
+     "lon": 80.21618,
+     "minute": 36,
+     "km": 11.13
+    },
+    {
+     "name": "Postal Colony",
+     "lat": 13.03652,
+     "lon": 80.22059,
+     "minute": 39,
+     "km": 11.68
+    },
+    {
+     "name": "Indian Bank Gowda Road",
+     "lat": 13.04075,
+     "lon": 80.22147,
+     "minute": 41,
+     "km": 12.16
+    },
+    {
+     "name": "Anjugam School",
+     "lat": 13.04169,
+     "lon": 80.22164,
+     "minute": 42,
+     "km": 12.26
+    },
+    {
+     "name": "Brindavan Street",
+     "lat": 13.04227,
+     "lon": 80.22463,
+     "minute": 43,
+     "km": 12.59
+    },
+    {
+     "name": "Panagal Park",
+     "lat": 13.04214,
+     "lon": 80.23311,
+     "minute": 47,
+     "km": 13.51
+    },
+    {
+     "name": "Pondy Bazaar",
+     "lat": 13.04078,
+     "lon": 80.23778,
+     "minute": 50,
+     "km": 14.04
+    },
+    {
+     "name": "Big Bazar",
+     "lat": 13.04045,
+     "lon": 80.23939,
+     "minute": 51,
+     "km": 14.22
+    },
+    {
+     "name": "Holy Angels School",
+     "lat": 13.04031,
+     "lon": 80.24154,
+     "minute": 52,
+     "km": 14.45
+    },
+    {
+     "name": "Pondy Bazar Globus",
+     "lat": 13.04014,
+     "lon": 80.24331,
+     "minute": 53,
+     "km": 14.64
+    },
+    {
+     "name": "Vanavil",
+     "lat": 13.04149,
+     "lon": 80.24742,
+     "minute": 56,
+     "km": 15.11
+    },
+    {
+     "name": "Teynampet Metro",
+     "lat": 13.0371,
+     "lon": 80.24662,
+     "minute": 57,
+     "km": 15.61
+    },
+    {
+     "name": "S.I.E.T College",
+     "lat": 13.03556,
+     "lon": 80.24794,
+     "minute": 58,
+     "km": 15.83
+    },
+    {
+     "name": "Gandhi Statue",
+     "lat": 13.03535,
+     "lon": 80.25055,
+     "minute": 59,
+     "km": 16.12
+    },
+    {
+     "name": "Anandhapuram",
+     "lat": 13.03738,
+     "lon": 80.25607,
+     "minute": 61,
+     "km": 16.76
+    },
+    {
+     "name": "Anjaneyar Temple",
+     "lat": 13.03874,
+     "lon": 80.25897,
+     "minute": 62,
+     "km": 17.1
+    },
+    {
+     "name": "Vivekananda College",
+     "lat": 13.03974,
+     "lon": 80.26416,
+     "minute": 63,
+     "km": 17.68
+    },
+    {
+     "name": "Luz Corner",
+     "lat": 13.03731,
+     "lon": 80.26621,
+     "minute": 64,
+     "km": 18.03
+    },
+    {
+     "name": "Mylapore",
+     "lat": 13.03661,
+     "lon": 80.26773,
+     "minute": 67,
+     "km": 18.21
+    },
+    {
+     "name": "Mylapore Tank",
+     "lat": 13.03432,
+     "lon": 80.26807,
+     "minute": 73,
+     "km": 18.47
+    },
+    {
+     "name": "Mandaveli Market",
+     "lat": 13.02901,
+     "lon": 80.26638,
+     "minute": 75,
+     "km": 19.08
+    },
+    {
+     "name": "Mandaveli Bus Terminus",
+     "lat": 13.02644,
+     "lon": 80.266,
+     "minute": 76,
+     "km": 19.37
+    }
+   ],
+   "back": [
+    {
+     "name": "Mandaveli Bus Terminus",
+     "lat": 13.02695,
+     "lon": 80.26056,
+     "minute": 0,
+     "km": 0.0
+    },
+    {
+     "name": "Mylapore Tank",
+     "lat": 13.034,
+     "lon": 80.26794,
+     "minute": 6,
+     "km": 1.12
+    },
+    {
+     "name": "Mylapore",
+     "lat": 13.03663,
+     "lon": 80.26764,
+     "minute": 7,
+     "km": 1.41
+    },
+    {
+     "name": "All India Radio Light House",
+     "lat": 13.03901,
+     "lon": 80.27871,
+     "minute": 14,
+     "km": 2.64
+    },
+    {
+     "name": "D.G.P Office",
+     "lat": 13.04329,
+     "lon": 80.27777,
+     "minute": 15,
+     "km": 3.13
+    },
+    {
+     "name": "City Centre Or Kalyani Hospital",
+     "lat": 13.04383,
+     "lon": 80.2717,
+     "minute": 16,
+     "km": 3.79
+    },
+    {
+     "name": "Yellow Pages",
+     "lat": 13.04444,
+     "lon": 80.26848,
+     "minute": 17,
+     "km": 4.14
+    },
+    {
+     "name": "Avm Rajeshwari Thirumana Mandapam",
+     "lat": 13.04453,
+     "lon": 80.26526,
+     "minute": 18,
+     "km": 4.49
+    },
+    {
+     "name": "New Woodlands",
+     "lat": 13.04466,
+     "lon": 80.26301,
+     "minute": 19,
+     "km": 4.74
+    },
+    {
+     "name": "Ramada Raj Park",
+     "lat": 13.04413,
+     "lon": 80.25973,
+     "minute": 20,
+     "km": 5.1
+    },
+    {
+     "name": "Narada Gana Sabha",
+     "lat": 13.04101,
+     "lon": 80.25853,
+     "minute": 21,
+     "km": 5.47
+    },
+    {
+     "name": "Cit Colony",
+     "lat": 13.03924,
+     "lon": 80.2575,
+     "minute": 22,
+     "km": 5.69
+    },
+    {
+     "name": "Anjaneyar Temple",
+     "lat": 13.03874,
+     "lon": 80.25897,
+     "minute": 27,
+     "km": 5.86
+    },
+    {
+     "name": "Cit Colony",
+     "lat": 13.03876,
+     "lon": 80.25762,
+     "minute": 28,
+     "km": 6.01
+    },
+    {
+     "name": "F.C.I Old",
+     "lat": 13.03814,
+     "lon": 80.25589,
+     "minute": 29,
+     "km": 6.21
+    },
+    {
+     "name": "Aalayamman Temple",
+     "lat": 13.03969,
+     "lon": 80.24455,
+     "minute": 34,
+     "km": 7.45
+    },
+    {
+     "name": "Pondy Bazar Globus",
+     "lat": 13.03997,
+     "lon": 80.24295,
+     "minute": 35,
+     "km": 7.63
+    },
+    {
+     "name": "Perumal Kovil",
+     "lat": 13.03559,
+     "lon": 80.23679,
+     "minute": 40,
+     "km": 8.45
+    },
+    {
+     "name": "Duraiswamy Subway Or Pothys",
+     "lat": 13.04071,
+     "lon": 80.23098,
+     "minute": 44,
+     "km": 9.3
+    },
+    {
+     "name": "Brindavan Street",
+     "lat": 13.04209,
+     "lon": 80.22506,
+     "minute": 46,
+     "km": 9.96
+    },
+    {
+     "name": "Anjugam School",
+     "lat": 13.0413,
+     "lon": 80.22169,
+     "minute": 48,
+     "km": 10.34
+    },
+    {
+     "name": "Indian Bank Gowda Road",
+     "lat": 13.04071,
+     "lon": 80.22155,
+     "minute": 49,
+     "km": 10.4
+    },
+    {
+     "name": "Postal Colony",
+     "lat": 13.03661,
+     "lon": 80.22075,
+     "minute": 51,
+     "km": 10.87
+    },
+    {
+     "name": "Ram Colony",
+     "lat": 13.03423,
+     "lon": 80.21618,
+     "minute": 54,
+     "km": 11.43
+    },
+    {
+     "name": "Intercity Bus Stop",
+     "lat": 13.03133,
+     "lon": 80.21571,
+     "minute": 55,
+     "km": 11.75
+    },
+    {
+     "name": "Ashok Nagar 11th Avenue",
+     "lat": 13.0317,
+     "lon": 80.21259,
+     "minute": 56,
+     "km": 12.1
+    },
+    {
+     "name": "K.K.Nagar E.S.I Hospital",
+     "lat": 13.03522,
+     "lon": 80.20863,
+     "minute": 58,
+     "km": 12.68
+    },
+    {
+     "name": "K.K.Nagar",
+     "lat": 13.03563,
+     "lon": 80.2057,
+     "minute": 59,
+     "km": 13.0
+    },
+    {
+     "name": "M G R Nagar Market",
+     "lat": 13.03641,
+     "lon": 80.20144,
+     "minute": 60,
+     "km": 13.47
+    },
+    {
+     "name": "Data Udupi Hotel",
+     "lat": 13.0368,
+     "lon": 80.19844,
+     "minute": 61,
+     "km": 13.79
+    },
+    {
+     "name": "M G R Nagar",
+     "lat": 13.03715,
+     "lon": 80.19603,
+     "minute": 62,
+     "km": 14.06
+    },
+    {
+     "name": "Munusamy Salai",
+     "lat": 13.03854,
+     "lon": 80.19282,
+     "minute": 63,
+     "km": 14.44
+    },
+    {
+     "name": "West Kk Nagar Depot",
+     "lat": 13.0442,
+     "lon": 80.19361,
+     "minute": 64,
+     "km": 15.07
+    },
+    {
+     "name": "Virugambakkam",
+     "lat": 13.04645,
+     "lon": 80.19011,
+     "minute": 66,
+     "km": 15.53
+    },
+    {
+     "name": "Alwar Thirunagar",
+     "lat": 13.04428,
+     "lon": 80.18492,
+     "minute": 69,
+     "km": 16.14
+    },
+    {
+     "name": "Kesavardhini",
+     "lat": 13.04189,
+     "lon": 80.17795,
+     "minute": 71,
+     "km": 16.94
+    },
+    {
+     "name": "Valasaravakkam",
+     "lat": 13.04104,
+     "lon": 80.1737,
+     "minute": 72,
+     "km": 17.41
+    },
+    {
+     "name": "Jai Garden",
+     "lat": 13.03879,
+     "lon": 80.16873,
+     "minute": 73,
+     "km": 18.0
+    },
+    {
+     "name": "Lakshmi Nagar",
+     "lat": 13.03818,
+     "lon": 80.16474,
+     "minute": 74,
+     "km": 18.44
+    },
+    {
+     "name": "Karambakkam",
+     "lat": 13.03745,
+     "lon": 80.15972,
+     "minute": 75,
+     "km": 18.99
+    },
+    {
+     "name": "Porur",
+     "lat": 13.03525,
+     "lon": 80.1547,
+     "minute": 76,
+     "km": 19.59
+    },
+    {
+     "name": "Ramachandra Hospital",
+     "lat": 13.03659,
+     "lon": 80.14306,
+     "minute": 78,
+     "km": 20.86
+    },
+    {
+     "name": "Iyyappanthangal Bus Terminus",
+     "lat": 13.03753,
+     "lon": 80.13477,
+     "minute": 80,
+     "km": 21.76
+    }
+   ],
+   "departures": [
+    279,
+    382,
+    424,
+    469,
+    582,
+    624,
+    664,
+    772,
+    819,
+    859,
+    967,
+    1009,
+    1049,
+    1157,
+    1199
+   ]
+  },
+  {
+   "id": "37",
+   "name": "Poonamallee",
+   "colour": "#8d5fd3",
+   "max_wait": 60,
+   "out": [
+    {
+     "name": "Iyyappanthangal Bus Depot",
+     "lat": 13.03797,
+     "lon": 80.13535,
+     "minute": 0,
+     "km": 0.0
+    },
+    {
+     "name": "Kattupakkam",
+     "lat": 13.04085,
+     "lon": 80.12787,
+     "minute": 4,
+     "km": 0.87
+    },
+    {
+     "name": "Poonamallee Municipality Or Kumananchavadi",
+     "lat": 13.0448,
+     "lon": 80.11589,
+     "minute": 7,
+     "km": 2.24
+    },
+    {
+     "name": "Karayanchavadi",
+     "lat": 13.04647,
+     "lon": 80.11113,
+     "minute": 8,
+     "km": 2.79
+    },
+    {
+     "name": "Kumananchavadi",
+     "lat": 13.04398,
+     "lon": 80.11521,
+     "minute": 12,
+     "km": 3.31
+    },
+    {
+     "name": "Kallarai",
+     "lat": 13.04911,
+     "lon": 80.10571,
+     "minute": 15,
+     "km": 4.49
+    },
+    {
+     "name": "Poonamallee Government Hospital",
+     "lat": 13.05023,
+     "lon": 80.09929,
+     "minute": 16,
+     "km": 5.19
+    },
+    {
+     "name": "Poonamallee",
+     "lat": 13.05087,
+     "lon": 80.09372,
+     "minute": 20,
+     "km": 5.8
+    }
+   ],
+   "back": [
+    {
+     "name": "Poonamallee",
+     "lat": 13.05087,
+     "lon": 80.09372,
+     "minute": 0.0,
+     "km": 0.0
+    },
+    {
+     "name": "Poonamallee Government Hospital",
+     "lat": 13.05036,
+     "lon": 80.09946,
+     "minute": 2.0,
+     "km": 0.62
+    },
+    {
+     "name": "Kallarai",
+     "lat": 13.04934,
+     "lon": 80.10559,
+     "minute": 4.0,
+     "km": 1.3
+    },
+    {
+     "name": "Karayanchavadi",
+     "lat": 13.04629,
+     "lon": 80.11204,
+     "minute": 6.0,
+     "km": 2.07
+    },
+    {
+     "name": "Poonamallee Municipality Or Kumananchavadi",
+     "lat": 13.04512,
+     "lon": 80.1156,
+     "minute": 7.0,
+     "km": 2.48
+    },
+    {
+     "name": "Vannan Kulam",
+     "lat": 13.04277,
+     "lon": 80.12377,
+     "minute": 10.0,
+     "km": 3.4
+    },
+    {
+     "name": "Kattupakkam",
+     "lat": 13.04073,
+     "lon": 80.12859,
+     "minute": 11.0,
+     "km": 3.97
+    },
+    {
+     "name": "Iyyappanthangal Bus Terminus",
+     "lat": 13.03753,
+     "lon": 80.13477,
+     "minute": 14.0,
+     "km": 4.73
+    }
+   ],
+   "departures": [
+    284,
+    285,
+    323,
+    333,
+    343,
+    363,
+    383,
+    423,
+    460,
+    790,
+    830,
+    850,
+    870,
+    890
+   ]
+  }
+ ]
+}

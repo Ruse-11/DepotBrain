@@ -1,0 +1,4 @@
+numpy>=2.0
+# On the Raspberry Pi without a screen, opencv-python-headless works for counting;
+# the zone editor and preview need the normal package.
+opencv-python>=4.10

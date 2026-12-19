@@ -1,0 +1,28 @@
+# Model files are downloaded, not committed
+models/
+
+# Footage and images of people never go into Git
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+
+# Local settings and output
+config*.json
+!config.example.json
+*.jsonl
+
+# Downloaded test footage (third-party, private use only)
+footage/
+
+# Pictures drawn by the evaluation script
+evaluation/output/
+
+# Downloaded route data (third-party licence, not redistributed)
+data/
+
+# Recorded days for the twin screen; rebuild with python -m simulator.record
+simulator/twin/twin.html

@@ -1,0 +1,19 @@
+{
+  "stop_id": "mock-stop-01",
+  "camera_id": "cam-1",
+  "zones": [],
+  "ignore": [],
+  "anchor": "feet",
+  "sample_interval_s": 5.0,
+  "dwell_s": 10.0,
+  "min_sightings": 3,
+  "max_gap_s": 11.0,
+  "match_radius": 0.35,
+  "detector": {
+    "model": "models/yolox_s.onnx",
+    "input_size": 640,
+    "score_threshold": 0.3,
+    "nms_threshold": 0.5,
+    "tiles": 2
+  }
+}
